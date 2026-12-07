@@ -1,0 +1,13 @@
+{
+  "name": "chain-breaker",
+  "version": "1.0.0",
+  "description": "Chain Breaker - XAUUSD 1-minute scalping bot with a phone-friendly web app (MT5 via MetaApi)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "metaapi.cloud-sdk": "^29.0.0"
+  }
+}
